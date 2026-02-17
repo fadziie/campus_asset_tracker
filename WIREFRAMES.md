@@ -1,8 +1,8 @@
-# Campus Asset Tracker - Wireframes & UI Architecture
+Campus Asset Tracker - Wireframes & UI Architecture
 
-## Application Navigation Structure
+Application Navigation Structure
 
-```
+
                               ┌─────────────────┐
                               │   LOGIN PAGE    │
                               │ (Public Access) │
@@ -32,13 +32,11 @@
    └────┬─────────┘
         ├──→ Add Facility
         └──→ View by Facility
-```
 
----
 
-## Wireframe: Login Page
+Wireframe: Login Page
 
-```
+
 ╔════════════════════════════════════════════════════════════╗
 ║                  CAMPUS ASSET TRACKER                      ║
 ╠════════════════════════════════════════════════════════════╣
@@ -61,13 +59,9 @@
 ║  ❌ Error Message (if applicable)                         ║
 ║                                                            ║
 ╚════════════════════════════════════════════════════════════╝
-```
 
----
+Wireframe: Dashboard Page (Admin View)
 
-## Wireframe: Dashboard Page (Admin View)
-
-```
 ╔════════════════════════════════════════════════════════════╗
 ║ CAMPUS ASSET TRACKER                                       ║
 ║ [Dashboard] [Assets] [Inventory] [Search] [Reports] [Logout]
@@ -88,13 +82,9 @@
 ║  └─────────────────┘  └─────────────────┘               ║
 ║                                                            ║
 ╚════════════════════════════════════════════════════════════╝
-```
 
----
+Wireframe: Assets List Page
 
-## Wireframe: Assets List Page
-
-```
 ╔════════════════════════════════════════════════════════════╗
 ║ CAMPUS ASSET TRACKER                                       ║
 ║ [Dashboard] [Assets] [Inventory] [Search] [Reports] [Logout]
@@ -117,13 +107,10 @@
 ║              < Previous | Page 1 of 5 | Next >           ║
 ║                                                            ║
 ╚════════════════════════════════════════════════════════════╝
-```
 
----
+Wireframe: Add/Edit Asset Form
 
-## Wireframe: Add/Edit Asset Form
 
-```
 ╔════════════════════════════════════════════════════════════╗
 ║ CAMPUS ASSET TRACKER                                       ║
 ║ [Dashboard] [Assets] [Inventory] [Search] [Reports] [Logout]
@@ -161,13 +148,9 @@
 ║  [  Save  ]  [  Cancel  ]                                 ║
 ║                                                            ║
 ╚════════════════════════════════════════════════════════════╝
-```
 
----
+Wireframe: Search Results Page
 
-## Wireframe: Search Results Page
-
-```
 ╔════════════════════════════════════════════════════════════╗
 ║ CAMPUS ASSET TRACKER                                       ║
 ║ [Dashboard] [Assets] [Inventory] [Search] [Reports] [Logout]
@@ -190,13 +173,10 @@
 ║  └─────────────────────────────────────────────────────┘  ║
 ║                                                            ║
 ╚════════════════════════════════════════════════════════════╝
-```
 
----
+Wireframe: Reports Page
 
-## Wireframe: Reports Page
 
-```
 ╔════════════════════════════════════════════════════════════╗
 ║ CAMPUS ASSET TRACKER                                       ║
 ║ [Dashboard] [Assets] [Inventory] [Search] [Reports] [Logout]
@@ -223,13 +203,10 @@
 ║  └──────────────────┘  └──────────────────┘               ║
 ║                                                            ║
 ╚════════════════════════════════════════════════════════════╝
-```
 
----
+Wireframe: Facilities Page
 
-## Wireframe: Facilities Page
 
-```
 ╔════════════════════════════════════════════════════════════╗
 ║ CAMPUS ASSET TRACKER                                       ║
 ║ [Dashboard] [Assets] [Inventory] [Search] [Reports] [Logout]
@@ -254,13 +231,9 @@
 ║  └──────────────┘  └──────────────┘                      ║
 ║                                                            ║
 ╚════════════════════════════════════════════════════════════╝
-```
 
----
+Responsive Design Breakpoints
 
-## Responsive Design Breakpoints
-
-```
 Desktop (1200px+)
 ├── Full navigation bar
 ├── Multi-column grids
@@ -276,13 +249,10 @@ Mobile (< 768px)
 ├── Single column layouts
 ├── Touch-friendly buttons
 └── Font scaling
-```
 
----
+Key UI/UX Features
 
-## Key UI/UX Features
-
-1. **Color Scheme**
+1. Color Scheme
    - Primary: #0066cc (Blue - Actions)
    - Dark: #2c3e50 (Header/Footer)
    - Success: #28a745 (Add/Active)
@@ -290,23 +260,23 @@ Mobile (< 768px)
    - Warning: #ffc107 (Maintenance)
    - Info: #17a2b8 (Inactive)
 
-2. **Status Badges**
+2. Status Badges
    - Active: Green badge
    - Inactive: Red badge
    - Maintenance: Yellow badge
 
-3. **Data Tables**
+3. Data Tables
    - Hover effect for rows
    - Sortable columns (future enhancement)
    - Responsive scrolling on mobile
 
-4. **Forms**
+4. Forms
    - Clear labels
    - Dropdown selects (not free text)
    - Confirmation dialogs for destructive actions
    - Error messages
 
-5. **Navigation**
+5. Navigation
    - Sticky header
    - Clear menu structure
    - Logout button
