@@ -275,7 +275,6 @@ export SECRET_KEY=your-secret-key
 
 Documentation
 
-- [PROJECT_REPORT.md](PROJECT_REPORT.md) - Comprehensive project report
 - [DATABASE_SCHEMA.md](DATABASE_SCHEMA.md) - Database design documentation
 - [WIREFRAMES.md](WIREFRAMES.md) - UI/UX wireframes and user flow
 
